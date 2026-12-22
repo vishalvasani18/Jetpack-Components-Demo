@@ -29,7 +29,7 @@ fun MainScreen() {
     val currentRoute by navController
         .currentBackStackEntryAsState()
         .let { entry ->
-            androidx.compose.runtime.derivedStateOf {
+            derivedStateOf {
                 entry.value?.destination?.route
             }
         }
